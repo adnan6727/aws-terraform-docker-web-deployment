@@ -40,7 +40,7 @@ flowchart TD
 ├── .gitignore
 ├── README.md
 └── site/
-    └── index.html #This should be your web application
+    └── index.html #This should be your web application I have not uploaded my index.htm file you can use yours but make sure to follow folder structure.
 ```
 
 ## Dockerfile
